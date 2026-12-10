@@ -24,13 +24,13 @@ const PROJECTS = [
   {
     id: "group",
     type: "Group",
-    title: "Midori Matcha Guide",
+    title: "抹茶 Matcha Guide",
     summary:
       "Compare ceremonial matcha you can buy online by price, origin, and value.",
     tags: ["JavaScript", "Research", "Group (solo)"],
     page: "group.html",
     thumb: "thumb-matcha.jpg",
-    thumbAlt: "Midori Matcha Guide page with matcha cards and prices",
+    thumbAlt: "抹茶 Matcha Guide page with matcha cards and prices",
     links: [
       {
         label: "Live site",
