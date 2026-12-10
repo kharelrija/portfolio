@@ -1,0 +1,189 @@
+:root {
+  --ink: #16181d;
+  --muted: #555b66;
+  --paper: #fbfbf9;
+  --line: #dcdcd6;
+  --accent: #1f5f8b;
+  --soft: #eef3f7;
+  --todo: #9a3412;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  background: var(--paper);
+  padding: 0.5rem 1rem;
+}
+
+.wrap {
+  width: min(100% - 2rem, 60rem);
+  margin-inline: auto;
+}
+
+header {
+  border-bottom: 1px solid var(--line);
+}
+
+header .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+  padding-block: 1rem;
+}
+
+.name {
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+}
+
+nav a[aria-current="page"] {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+main {
+  padding-block: 2.5rem 4rem;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.15;
+  margin: 0.25rem 0 1rem;
+}
+
+h2 {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+p,
+li {
+  max-width: 70ch;
+}
+
+li + li {
+  margin-top: 0.4rem;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+.lede {
+  font-size: 1.15rem;
+  color: var(--muted);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1rem;
+  margin-block: 1rem;
+}
+
+.card {
+  border: 1px solid var(--line);
+  background: #fff;
+  padding: 1.25rem;
+  border-radius: 6px;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.chosen {
+  border: 2px solid var(--accent);
+}
+
+.note {
+  background: var(--soft);
+  border-left: 4px solid var(--accent);
+  padding: 0.75rem 1rem;
+}
+
+.todo {
+  border: 2px dashed var(--todo);
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+}
+
+.todo strong {
+  color: var(--todo);
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+th,
+td {
+  border: 1px solid var(--line);
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+thead th {
+  background: var(--soft);
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  padding-block: 1.5rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}

@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Portfolio plan: target role, reader, two layouts, user stories and checks."
+    />
+    <title>Portfolio Plan — Rija Kharel</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap">
+        <a class="name" href="index.html">Rija Kharel</a>
+        <nav aria-label="Main navigation">
+          <a href="index.html">Project record</a>
+          <a href="plan.html" aria-current="page">Plan</a>
+          <a href="https://github.com/kharelrija">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="wrap">
+      <p class="eyebrow">Review 2 · Plan · Portfolio</p>
+      <h1>Two ways a hiring manager could find evidence of my work.</h1>
+      <p class="lede">
+        This plan is based on my career research. I compared two real postings,
+        Amazon's Software Dev Engineer II and Anthropic's Forward Deployed
+        Engineer. It covers who the portfolio is for, two layouts, the user
+        stories and how I'll check them, and how I'll handle keyboard, phone,
+        privacy, and measurement. My full career reflection stays private in
+        Canvas.
+      </p>
+
+      <h2 id="role">1. Target role, reader, and goal</h2>
+      <ul>
+        <li>
+          <strong>Target role:</strong> software engineer now, with a
+          longer-term path toward forward deployed engineer. That's an engineer
+          who builds working software with and for real users.
+        </li>
+        <li>
+          <strong>Reader:</strong> a hiring manager or technical recruiter who
+          spends about a minute on the site, often on a phone, and wants proof
+          that I can build things, not just a list of skills.
+        </li>
+        <li>
+          <strong>Goal:</strong> in under a minute, the reader can see what I
+          build, open real code, and see that I work the way both postings
+          describe: I turn requirements into working software, test it with real
+          people, and document what I changed.
+        </li>
+        <li>
+          <strong>Research finding behind it:</strong> Amazon's posting asks for
+          turning functional requirements into supportable solutions and
+          documenting the work. Anthropic's asks for building inside customer
+          systems and documenting repeatable patterns. So my portfolio leads
+          with <em>projects that show a process</em>
+          (research → plan → build → improve), not with a skills list.
+        </li>
+      </ul>
+
+      <h2 id="layouts">2. Two layouts and tools</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Layout A: One-page scroll</h3>
+          <p>
+            Intro → three project cards → skills → résumé, GitHub, LinkedIn →
+            contact, all on one page.
+          </p>
+          <p>
+            <strong>Good:</strong> fast, nothing to click through, easy on a
+            phone.
+          </p>
+          <p>
+            <strong>Risk:</strong> no room to show <em>how</em> I worked on each
+            project.
+          </p>
+        </div>
+        <div class="card chosen">
+          <h3>
+            Layout B: Projects-first with case studies (leaning toward this)
+          </h3>
+          <p>
+            A short intro and a grid of project cards. Each card opens a case
+            study: problem, user, what I built, how I tested it, what I changed,
+            and links to the live site and code.
+          </p>
+          <p>
+            <strong>Good:</strong> shows the research-to-improve process both
+            postings reward.
+          </p>
+          <p>
+            <strong>Risk:</strong> one more click, so the cards must already say
+            enough.
+          </p>
+        </div>
+      </div>
+      <p>
+        <strong>Tools:</strong> plain HTML, CSS, and a little JavaScript on
+        GitHub Pages, the same setup as my T-shirt project. I also considered
+        React with Vite. I'm not using it yet because the site is small and has
+        no build step, and GitHub Pages serves plain files directly. I'll build
+        both layouts in Build A/B and test them with a classmate before
+        choosing.
+      </p>
+      <p>
+        <strong>Look:</strong> clean and calm. Lots of white space, one blue
+        accent, a readable system font, and high contrast. The impression I
+        want: <em>clear, reliable, practical</em>. An engineer who explains
+        things plainly, which matters for a customer-facing role like FDE.
+      </p>
+
+      <h2 id="stories">3. User stories and checks</h2>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">#</th>
+              <th scope="col">User story</th>
+              <th scope="col">How I'll check it</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">1</th>
+              <td>
+                As a hiring manager, I want to know in 10 seconds what role I'm
+                aiming for and what I build, so I can decide whether to keep
+                reading.
+              </td>
+              <td>
+                After 10 seconds on the home page, a classmate can say my target
+                role and name one project.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">2</th>
+              <td>
+                As a hiring manager, I want to find what I built in the group
+                project and open the code on my phone.
+              </td>
+              <td>
+                On a phone, it takes 3 taps or fewer to get from the home page
+                to the group project's case study and its GitHub repo, and the
+                repo opens.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">3</th>
+              <td>
+                As a hiring manager, I want to see how I tested and improved the
+                T-shirt project, so I know I don't stop at "it works for me."
+              </td>
+              <td>
+                From the T-shirt card, a reader reaches the live A/B versions
+                and the Improve page, and can say what changed after the
+                classmate test.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">4</th>
+              <td>
+                As a recruiter, I want to open my résumé without downloading
+                anything strange, and see only safe contact info.
+              </td>
+              <td>
+                The résumé link opens a PDF in the browser. It shows email,
+                GitHub, and LinkedIn only: no phone or home address.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">5</th>
+              <td>
+                As a hiring manager, I want to confirm I'm real, so I check my
+                GitHub and LinkedIn.
+              </td>
+              <td>
+                Both links open my real profiles. My GitHub profile pins the
+                T-shirt, group, and portfolio repos.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Links the portfolio must include</h3>
+      <ul>
+        <li>
+          T-shirt project:
+          <a href="https://kharelrija.github.io/IS117-Research/"
+            >live project record</a
+          >
+          · <a href="https://github.com/kharelrija/IS117-Research">repo</a> ·
+          Brand Studio
+          <a href="https://github.com/kharelrija/is117-brand-studio">repo</a>
+        </li>
+        <li>Group business project: <em>repo link to add</em></li>
+        <li>
+          Portfolio: <a href="https://github.com/kharelrija/portfolio">repo</a>
+        </li>
+        <li>
+          GitHub profile:
+          <a href="https://github.com/kharelrija">github.com/kharelrija</a>
+        </li>
+        <li>LinkedIn: <em>profile link to add</em></li>
+        <li>Résumé (PDF): <em>to add</em></li>
+      </ul>
+
+      <h2 id="react">
+        4. One idea from the React documentary, using my own site
+      </h2>
+      <p>
+        <strong>Component:</strong> a reusable piece of a page. My
+        <em>project card</em> is a component. Every project (T-shirt, group,
+        portfolio) uses the same card with a title, my role, one sentence on
+        what I built, and links to the live site and code. I write the card once
+        and fill it with different data.
+      </p>
+      <p>
+        <strong>State:</strong> information that can change. On my portfolio,
+        the state is <em>which filter is selected</em> (All / Individual /
+        Group). When the reader picks "Group," the page shows only the group
+        project's card. In my T-shirt store, the state was the size and quantity
+        a shopper chose. React was built so the page updates automatically when
+        state changes. I'll do it with plain JavaScript, but it's the same idea.
+      </p>
+
+      <h2 id="quality">5. Keyboard, phone, privacy, measurement</h2>
+      <ul>
+        <li>
+          <strong>Keyboard check:</strong> using only Tab and Enter, reach every
+          project card, open a case study, and open the résumé, GitHub, and
+          LinkedIn links. Focus must always be visible.
+        </li>
+        <li>
+          <strong>Phone check:</strong> open the site on my phone and at 375 px
+          wide in browser dev tools. Single column, no sideways scrolling, and
+          links big enough to tap.
+        </li>
+        <li>
+          <strong>Protecting private data:</strong> no phone number, home
+          address, student ID, or eligibility details on the site or the public
+          résumé. Contact goes through email and LinkedIn only. My career
+          reflection and personal eligibility stay private in Canvas.
+        </li>
+        <li>
+          <strong>One thing worth measuring:</strong> which project readers open
+          most, and whether anyone reaches the code.
+          <strong>Tool:</strong> GitHub's repository
+          <em>Insights → Traffic</em> page, which shows views and referring
+          sites for each repo. A privacy-friendly counter like GoatCounter could
+          count clicks on the site itself later. (Planned only, not installed.)
+        </li>
+      </ul>
+
+      <h2 id="ai">6. How AI helped</h2>
+      <p>
+        I used Claude to review my research and plan one decision at a time:
+        role → reader → layouts → stories → checks. I read and revised its
+        suggestions before asking for any code. For example, I kept plain HTML
+        instead of React because the site is small and GitHub Pages serves it
+        without a build step. I checked the job details it summarized by opening
+        both original postings myself.
+      </p>
+
+      <h2 id="peer">7. Classmate feedback on the plan</h2>
+      <div class="todo">
+        <p>
+          <strong>To do in class (Dec 10):</strong> a classmate reads one user
+          story and explains it and how they'd test it.
+        </p>
+        <ul>
+          <li>Classmate: <em>name / GitHub username</em></li>
+          <li>Story they explained: <em>#…</em></li>
+          <li>What they said / what was unclear: <em>…</em></li>
+          <li>How I revised the plan because of it: <em>…</em></li>
+          <li>GitHub issue: <em>link</em></li>
+        </ul>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        IS117 portfolio project ·
+        <a href="https://github.com/kharelrija/portfolio">Repository</a>
+      </div>
+    </footer>
+  </body>
+</html>
