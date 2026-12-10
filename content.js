@@ -7,10 +7,9 @@ const PROJECTS = [
   {
     id: "tshirt",
     type: "Individual",
-    title: "EVERTHREAD: an honest T-shirt store",
-    summary:
-      "A brand, research on three real clothing sites, and two checkout designs to compare: everything on one page vs. guided steps. Orders stay saved after a reload.",
-    tags: ["HTML", "CSS", "JavaScript", "localStorage", "A/B test"],
+    title: "EVERTHREAD",
+    summary: "An honest T-shirt store, built and tested two ways.",
+    tags: ["JavaScript", "A/B test", "Research"],
     page: "tshirt.html",
     links: [
       {
@@ -23,8 +22,8 @@ const PROJECTS = [
   {
     id: "group",
     type: "Group",
-    title: "Group business project",
-    summary: "Details coming soon: what our team built and the part I owned.",
+    title: "Group Project",
+    summary: "In progress.",
     tags: ["Team project"],
     page: "group.html",
     links: [],
@@ -32,10 +31,9 @@ const PROJECTS = [
   {
     id: "portfolio",
     type: "Individual",
-    title: "This portfolio",
-    summary:
-      "Planned for a hiring manager with about a minute. Two layouts of the same content, built from one data file.",
-    tags: ["HTML", "CSS", "JavaScript", "Planning"],
+    title: "Portfolio",
+    summary: "Two layouts, one source of content.",
+    tags: ["HTML", "CSS", "Planning"],
     page: "portfolio.html",
     links: [
       { label: "Plan", href: "plan.html" },
@@ -51,7 +49,7 @@ function renderCard(project) {
 
   const type = document.createElement("p");
   type.className = "eyebrow";
-  type.textContent = `${project.type} project`;
+  type.textContent = project.type;
 
   const heading = document.createElement("h3");
   const titleLink = document.createElement("a");
@@ -75,7 +73,7 @@ function renderCard(project) {
   links.className = "card-links";
   const details = document.createElement("a");
   details.href = project.page;
-  details.textContent = "Read the case study →";
+  details.textContent = "Case study →";
   links.append(details);
   project.links.forEach((link) => {
     const anchor = document.createElement("a");
