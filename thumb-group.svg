@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Group project, in progress">
+  <rect width="1280" height="720" fill="#e9ebdd"/>
+  <circle cx="1080" cy="140" r="220" fill="#a9b79a" opacity="0.45"/>
+  <circle cx="180" cy="640" r="260" fill="#526b50" opacity="0.18"/>
+  <text x="96" y="330" font-family="Georgia, serif" font-size="96" fill="#243d32">Group Project</text>
+  <text x="100" y="410" font-family="Helvetica, Arial, sans-serif" font-size="40" letter-spacing="6" fill="#526b50">IN PROGRESS</text>
+</svg>

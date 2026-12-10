@@ -11,6 +11,8 @@ const PROJECTS = [
     summary: "An honest T-shirt store, built and tested two ways.",
     tags: ["JavaScript", "A/B test", "Research"],
     page: "tshirt.html",
+    thumb: "thumb-everthread.jpg",
+    thumbAlt: "EVERTHREAD checkout page with a white T-shirt",
     links: [
       {
         label: "Live site",
@@ -23,9 +25,12 @@ const PROJECTS = [
     id: "group",
     type: "Group",
     title: "Group Project",
-    summary: "In progress.",
+    summary:
+      "In progress. Case study will be updated when the team project is finished.",
     tags: ["Team project"],
     page: "group.html",
+    thumb: "thumb-group.svg",
+    thumbAlt: "Group project, in progress",
     links: [],
   },
   {
@@ -35,6 +40,8 @@ const PROJECTS = [
     summary: "Two layouts, one source of content.",
     tags: ["HTML", "CSS", "Planning"],
     page: "portfolio.html",
+    thumb: "thumb-portfolio.jpg",
+    thumbAlt: "Portfolio home page",
     links: [
       { label: "Plan", href: "plan.html" },
       { label: "Code", href: "https://github.com/kharelrija/portfolio" },
@@ -43,13 +50,31 @@ const PROJECTS = [
 ];
 
 function renderCard(project) {
-  const card = document.createElement("article");
-  card.className = "card project-card";
-  card.dataset.type = project.type;
+  const item = document.createElement("article");
+  item.className = "work-item project-card";
+  item.dataset.type = project.type;
+
+  const thumb = document.createElement("a");
+  thumb.className = "thumb";
+  thumb.href = project.page;
+  thumb.setAttribute("aria-label", `${project.title} case study`);
+  const img = document.createElement("img");
+  img.src = project.thumb;
+  img.alt = project.thumbAlt;
+  img.loading = "lazy";
+  img.width = 1280;
+  img.height = 720;
+  const badge = document.createElement("span");
+  badge.className = "thumb-badge";
+  badge.textContent = project.type;
+  thumb.append(img, badge);
+
+  const body = document.createElement("div");
+  body.className = "work-body";
 
   const type = document.createElement("p");
   type.className = "eyebrow";
-  type.textContent = project.type;
+  type.textContent = project.tags.join(" · ");
 
   const heading = document.createElement("h3");
   const titleLink = document.createElement("a");
@@ -60,20 +85,11 @@ function renderCard(project) {
   const summary = document.createElement("p");
   summary.textContent = project.summary;
 
-  const tags = document.createElement("ul");
-  tags.className = "tags";
-  tags.setAttribute("aria-label", "Tools used");
-  project.tags.forEach((tag) => {
-    const item = document.createElement("li");
-    item.textContent = tag;
-    tags.append(item);
-  });
-
   const links = document.createElement("p");
-  links.className = "card-links";
+  links.className = "work-links";
   const details = document.createElement("a");
   details.href = project.page;
-  details.textContent = "Case study →";
+  details.textContent = "Case study";
   links.append(details);
   project.links.forEach((link) => {
     const anchor = document.createElement("a");
@@ -82,8 +98,9 @@ function renderCard(project) {
     links.append(anchor);
   });
 
-  card.append(type, heading, summary, tags, links);
-  return card;
+  body.append(type, heading, summary, links);
+  item.append(thumb, body);
+  return item;
 }
 
 function setupProjects() {
