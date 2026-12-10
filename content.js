@@ -24,14 +24,20 @@ const PROJECTS = [
   {
     id: "group",
     type: "Group",
-    title: "Group Project",
+    title: "Midori Matcha Guide",
     summary:
-      "In progress. Case study will be updated when the team project is finished.",
-    tags: ["Team project"],
+      "Compare ceremonial matcha you can buy online by price, origin, and value.",
+    tags: ["JavaScript", "Research", "Group (solo)"],
     page: "group.html",
-    thumb: "thumb-group.svg",
-    thumbAlt: "Group project, in progress",
-    links: [],
+    thumb: "thumb-matcha.jpg",
+    thumbAlt: "Midori Matcha Guide page with matcha cards and prices",
+    links: [
+      {
+        label: "Live site",
+        href: "https://kharelrija.github.io/group-business/guide.html",
+      },
+      { label: "Code", href: "https://github.com/kharelrija/group-business" },
+    ],
   },
   {
     id: "portfolio",
