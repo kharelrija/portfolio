@@ -1,16 +1,16 @@
 @import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;700&display=swap");
 
 :root {
-  --forest: #243d32;
-  --olive: #526b50;
-  --sage: #a9b79a;
-  --soft: #e9ebdd;
-  --ivory: #f7f6f0;
+  --forest: #1a2e24;
+  --olive: #3d553b;
+  --sage: #8c9f7b;
+  --soft: #e0e5d0;
+  --ivory: #f5f4ec;
   --ink: var(--forest);
   --muted: var(--olive);
   --paper: var(--ivory);
   --card: #fff;
-  --line: #d9dccb;
+  --line: #c7cfb5;
   --accent: var(--olive);
   --todo: #8a4b2a;
   --serif: "DM Serif Display", Georgia, serif;
@@ -516,7 +516,7 @@ header a:focus-visible {
   overflow: hidden;
   background: var(--soft);
   border: 1px solid var(--line);
-  box-shadow: 0 10px 30px rgb(36 61 50 / 10%);
+  box-shadow: 0 10px 30px rgb(26 46 36 / 14%);
   transition:
     transform 0.25s ease,
     box-shadow 0.25s ease;
@@ -532,7 +532,7 @@ header a:focus-visible {
 
 .thumb:hover {
   transform: translateY(-4px);
-  box-shadow: 0 16px 40px rgb(36 61 50 / 18%);
+  box-shadow: 0 16px 40px rgb(26 46 36 / 22%);
 }
 
 .thumb-badge {
@@ -683,4 +683,27 @@ header a:focus-visible {
   .work-list {
     gap: 3.5rem;
   }
+}
+
+/* Contrast: each project sits on a soft green panel so the light thumbnails stand out */
+
+.work-item {
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 1.5rem;
+}
+
+.thumb {
+  border: 1px solid var(--sage);
+  box-shadow: 0 14px 34px rgb(26 46 36 / 20%);
+}
+
+.case-thumb .thumb {
+  outline: 10px solid var(--soft);
+  outline-offset: 0;
+}
+
+.thumb-badge {
+  background: var(--forest);
 }
