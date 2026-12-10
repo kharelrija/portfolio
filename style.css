@@ -663,3 +663,24 @@ header a:focus-visible {
     gap: 2rem;
   }
 }
+
+/* More breathing room between projects and before the buttons */
+
+.work-list {
+  gap: 4rem;
+  margin-top: 2.5rem;
+}
+
+.work-body .work-links {
+  margin-top: 1.5rem;
+}
+
+.work-body h3 {
+  margin: 0.5rem 0 0.75rem;
+}
+
+@media (width <= 720px) {
+  .work-list {
+    gap: 3.5rem;
+  }
+}
