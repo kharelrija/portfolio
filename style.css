@@ -59,7 +59,7 @@ button:focus-visible {
 }
 
 .wrap {
-  width: min(100% - 2.5rem, 56rem);
+  width: min(100% - 3rem, 76rem);
   margin-inline: auto;
 }
 
@@ -604,4 +604,62 @@ header a:focus-visible {
 .case.card .case-thumb {
   margin: 0 0 1.25rem;
   max-width: none;
+}
+
+/* Wider hero: intro left, quick facts right */
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 3rem;
+  align-items: center;
+  padding-block: 4rem 2rem;
+}
+
+.hero .lede {
+  max-width: 58ch;
+}
+
+.glance {
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 2rem;
+}
+
+.glance dl {
+  margin: 1rem 0 0;
+}
+
+.glance dt {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--olive);
+  margin-top: 1rem;
+}
+
+.glance dt:first-child {
+  margin-top: 0;
+}
+
+.glance dd {
+  margin: 0.2rem 0 0;
+  color: var(--forest);
+  font-weight: 500;
+}
+
+.work-item {
+  gap: 3rem;
+}
+
+.work-body h3 {
+  font-size: 2.1rem;
+}
+
+@media (width <= 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
 }
