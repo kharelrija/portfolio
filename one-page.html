@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Rija Kharel's portfolio on one page." />
+    <title>Rija Kharel — Portfolio (one page)</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap">
+        <a class="name" href="index.html">Rija Kharel</a>
+        <nav aria-label="Main navigation">
+          <a href="index.html">Home</a
+          ><a href="one-page.html" aria-current="page">One page</a
+          ><a href="record.html">Project record</a><a href="plan.html">Plan</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <section class="hero" aria-labelledby="intro-title">
+        <div>
+          <p class="eyebrow">NJIT student · IS117 · One-page version</p>
+          <h1 id="intro-title">
+            I turn what people need into working web pages, then test them with
+            real users.
+          </h1>
+          <p class="lede">
+            I'm building toward a software engineering role, and long-term
+            toward forward deployed engineering: building software with and for
+            the people who use it.
+          </p>
+          <div class="hero-links">
+            <a class="button button-primary" href="#projects"
+              >See my projects</a
+            >
+            <a class="button" href="https://github.com/kharelrija">GitHub</a>
+            <a class="button" href="Rija_Kharel_Resume.pdf">Résumé (PDF)</a>
+          </div>
+        </div>
+        <dl class="facts">
+          <dt>Aiming for</dt>
+          <dd>Software engineer → forward deployed engineer</dd>
+          <dt>Building with</dt>
+          <dd>HTML, CSS, JavaScript, Python, Git and GitHub</dd>
+          <dt>Learning next</dt>
+          <dd>Java and building with LLMs</dd>
+        </dl>
+      </section>
+      <section id="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title">Projects</h2>
+        <article class="card case" id="tshirt">
+          <p class="eyebrow">Individual project</p>
+          <h3>EVERTHREAD: an honest T-shirt store</h3>
+          <dl>
+            <dt>Problem</dt>
+            <dd>
+              Clothing sites push "was" prices and vague claims. I wanted a
+              store for shoppers who want plain, honest product information.
+            </dd>
+            <dt>What I built</dt>
+            <dd>
+              A brand and style guide, research on three real clothing sites,
+              and two checkout versions: everything on one page (A) vs. guided
+              steps (B). Demo orders save in the browser, so the reference and
+              total survive a reload.
+            </dd>
+            <dt>How I tested it</dt>
+            <dd>
+              Automated browser checks for both versions: the total math,
+              rejected bad quantities, saving after reload, keyboard-only
+              ordering, and phone width. A classmate test without coaching comes
+              next.
+            </dd>
+            <dt>Links</dt>
+            <dd>
+              <a href="https://kharelrija.github.io/IS117-Research/"
+                >Live site</a
+              >
+              ·
+              <a href="https://kharelrija.github.io/IS117-Research/shop-a.html"
+                >Version A</a
+              >
+              ·
+              <a href="https://kharelrija.github.io/IS117-Research/shop-b.html"
+                >Version B</a
+              >
+              · <a href="https://github.com/kharelrija/IS117-Research">Code</a>
+            </dd>
+          </dl>
+        </article>
+        <article class="card case" id="group" style="margin-top: 1rem">
+          <p class="eyebrow">Group project</p>
+          <h3>Group business project</h3>
+          <p>Details coming soon: what our team built and the part I owned.</p>
+        </article>
+        <article class="card case" id="portfolio" style="margin-top: 1rem">
+          <p class="eyebrow">Individual project</p>
+          <h3>This portfolio</h3>
+          <dl>
+            <dt>Problem</dt>
+            <dd>
+              A hiring manager has about a minute and wants proof, not a skills
+              list.
+            </dd>
+            <dt>What I built</dt>
+            <dd>
+              Two layouts of the same content: a home page with project pages,
+              and this one-page version. Project cards come from one data file.
+            </dd>
+            <dt>Links</dt>
+            <dd>
+              <a href="portfolio.html">Case study</a> ·
+              <a href="plan.html">Plan</a> ·
+              <a href="record.html">Project record</a> ·
+              <a href="https://github.com/kharelrija/portfolio">Code</a>
+            </dd>
+          </dl>
+        </article>
+      </section>
+      <section aria-labelledby="how-title">
+        <h2 id="how-title">How I work</h2>
+        <ol class="steps">
+          <li>
+            <strong>Research</strong><br />Look at real examples and decide who
+            it's for.
+          </li>
+          <li>
+            <strong>Plan</strong><br />Write user stories, each with a check I
+            can test.
+          </li>
+          <li>
+            <strong>Build A/B</strong><br />Build two versions so a real test
+            picks the better one.
+          </li>
+          <li>
+            <strong>Improve</strong><br />Watch someone use it, fix one thing,
+            and have them try again.
+          </li>
+        </ol>
+      </section>
+      <section aria-labelledby="contact-title">
+        <h2 id="contact-title">Find me</h2>
+        <div class="hero-links">
+          <a class="button" href="https://github.com/kharelrija"
+            >GitHub: kharelrija</a
+          >
+          <a class="button" href="https://www.linkedin.com/in/rija-k-783848369/"
+            >LinkedIn</a
+          >
+          <a class="button" href="Rija_Kharel_Resume.pdf">Résumé (PDF)</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        Rija Kharel · IS117 portfolio ·
+        <a href="https://github.com/kharelrija/portfolio">Code on GitHub</a> ·
+        No phone number or home address is published here.
+      </div>
+    </footer>
+  </body>
+</html>

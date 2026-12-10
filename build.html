@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Portfolio Build A/B: two layouts, setup, checks, and choice."
+    />
+    <title>Build A/B — Rija Kharel</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap">
+        <a class="name" href="index.html">Rija Kharel</a>
+        <nav aria-label="Main navigation">
+          <a href="index.html">Home</a><a href="one-page.html">One page</a
+          ><a href="record.html">Project record</a><a href="plan.html">Plan</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <p class="eyebrow">Review 3 · Build A/B · Portfolio</p>
+      <h1>Two portfolio layouts, same content, same checks.</h1>
+      <p class="lede">
+        Both versions show the same projects, résumé, and profiles. Only the
+        layout differs, so a reader test compares the layout and nothing else.
+      </p>
+
+      <div class="cards">
+        <div class="card">
+          <h3><a href="index.html">Layout B: Home + project pages →</a></h3>
+          <p>
+            Short intro, filterable project cards (All / Individual / Group),
+            and a case study page per project.
+          </p>
+        </div>
+        <div class="card">
+          <h3>
+            <a href="one-page.html">Layout A: Everything on one page →</a>
+          </h3>
+          <p>
+            Intro, every project case study, how I work, and links, all on one
+            scrolling page.
+          </p>
+        </div>
+      </div>
+
+      <h2 id="status">What's finished and what's planned</h2>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Item</th>
+              <th scope="col">Status</th>
+              <th scope="col">Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">T-shirt case study</th>
+              <td>Finished. The project's peer test is still pending.</td>
+              <td>
+                <a href="tshirt.html">Case study</a> ·
+                <a href="https://kharelrija.github.io/IS117-Research/">Live</a>
+                ·
+                <a href="https://github.com/kharelrija/IS117-Research">Code</a>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Group case study</th>
+              <td>
+                Planned. Waiting on my group assignment from Professor Williams.
+              </td>
+              <td><a href="group.html">Current version</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Portfolio case study</th>
+              <td>Finished</td>
+              <td>
+                <a href="portfolio.html">Case study</a> ·
+                <a href="https://github.com/kharelrija/portfolio">Code</a>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Résumé</th>
+              <td>Draft PDF</td>
+              <td><a href="Rija_Kharel_Resume.pdf">Résumé</a></td>
+            </tr>
+            <tr>
+              <th scope="row">LinkedIn / GitHub</th>
+              <td>Real profiles</td>
+              <td>
+                <a href="https://www.linkedin.com/in/rija-k-783848369/"
+                  >LinkedIn</a
+                >
+                · <a href="https://github.com/kharelrija">GitHub</a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="setup">Repository and setup</h2>
+      <ul>
+        <li>
+          Repository:
+          <a href="https://github.com/kharelrija/portfolio"
+            >kharelrija/portfolio</a
+          >. Plain HTML, CSS, and JavaScript, published with GitHub Pages from
+          the <code>main</code> branch root. No build step.
+        </li>
+        <li>
+          <code>content.js</code> holds the project list and one
+          <code>renderCard()</code> function (the reusable component). The All /
+          Individual / Group filter is the page's state.
+        </li>
+        <li>
+          Run it locally: open the folder with any static server (for example
+          <code>python3 -m http.server</code>) and visit
+          <code>localhost:8000</code>.
+        </li>
+      </ul>
+
+      <h2 id="checks">Same checks, both layouts</h2>
+      <p class="muted">
+        Run in headless Chrome at phone size (375 px) on Dec 10, 2026.
+      </p>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Check</th>
+              <th scope="col">Layout A (one page)</th>
+              <th scope="col">Layout B (home + pages)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">T-shirt project: live site and code linked</th>
+              <td>Pass, on the page</td>
+              <td>Pass, on the card. The case study is 1 tap away.</td>
+            </tr>
+            <tr>
+              <th scope="row">Group project findable</th>
+              <td>Pass, on the page (labeled in progress)</td>
+              <td>Pass: 1 tap, or the Group filter then 1 tap</td>
+            </tr>
+            <tr>
+              <th scope="row">Portfolio repo linked</th>
+              <td>Pass</td>
+              <td>Pass</td>
+            </tr>
+            <tr>
+              <th scope="row">Résumé, LinkedIn, GitHub open</th>
+              <td>Pass</td>
+              <td>Pass</td>
+            </tr>
+            <tr>
+              <th scope="row">Keyboard: Tab presses to reach the résumé</th>
+              <td>9</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <th scope="row">Page length on a phone</th>
+              <td>about 3,700 px of scrolling</td>
+              <td>about 3,100 px, with details on separate pages</td>
+            </tr>
+            <tr>
+              <th scope="row">
+                No sideways scroll at 375 px, all internal links open
+              </th>
+              <td>Pass</td>
+              <td>Pass</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="peer">Classmate test (no coaching)</h2>
+      <div class="todo">
+        <p>
+          <strong>To do in class (Dec 10):</strong> a classmate uses each layout
+          to find both projects, my part in each, and my résumé, then opens my
+          LinkedIn, GitHub, and code. I watch silently and time it.
+        </p>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col"></th>
+                <th scope="col">Layout A</th>
+                <th scope="col">Layout B</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Time to find everything</th>
+                <td>… sec</td>
+                <td>… sec</td>
+              </tr>
+              <tr>
+                <th scope="row">Where they hesitated</th>
+                <td>…</td>
+                <td>…</td>
+              </tr>
+              <tr>
+                <th scope="row">What they said</th>
+                <td>…</td>
+                <td>…</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Classmate: <em>name / GitHub username</em> · Issue: <em>link</em></p>
+      </div>
+
+      <h2 id="choice">Which layout I'd use</h2>
+      <div class="todo">
+        <p>
+          <strong>Decide after the classmate test.</strong> My prediction:
+          <em>Layout B</em>. It's shorter on a phone, and each case study has
+          room to show my process, which both job postings reward. Layout A wins
+          if the reader just wants to scan everything at once.
+        </p>
+        <p>Choice: <em>A / B</em>, because <em>…</em></p>
+      </div>
+
+      <h2 id="ai">What I built and how AI helped</h2>
+      <p>
+        I decided the target role, the reader, the two layouts, what goes on
+        each case study, and the look, based on my plan and the two job
+        postings. Claude wrote the first version of the HTML, CSS, and
+        <code>content.js</code> from that plan and ran the automated checks
+        above. I reviewed the pages, uploaded them, added my real LinkedIn and
+        résumé, and will run the classmate test myself.
+      </p>
+    </main>
+    <footer>
+      <div class="wrap">
+        Rija Kharel · IS117 portfolio ·
+        <a href="https://github.com/kharelrija/portfolio">Code on GitHub</a> ·
+        No phone number or home address is published here.
+      </div>
+    </footer>
+  </body>
+</html>

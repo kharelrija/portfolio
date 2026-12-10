@@ -5,11 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Rija Kharel's IS117 portfolio project record."
+      content="Rija Kharel's portfolio: projects, process, and links."
     />
-    <title>Portfolio Project Record — Rija Kharel</title>
+    <title>Rija Kharel — Portfolio</title>
     <link rel="icon" href="data:," />
     <link rel="stylesheet" href="style.css" />
+    <script src="content.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -17,67 +18,113 @@
       <div class="wrap">
         <a class="name" href="index.html">Rija Kharel</a>
         <nav aria-label="Main navigation">
-          <a href="index.html" aria-current="page">Project record</a>
-          <a href="plan.html">Plan</a>
-          <a href="https://github.com/kharelrija">GitHub</a>
+          <a href="index.html" aria-current="page">Home</a
+          ><a href="one-page.html">One page</a
+          ><a href="record.html">Project record</a><a href="plan.html">Plan</a>
         </nav>
       </div>
     </header>
     <main id="main" class="wrap">
-      <p class="eyebrow">IS117 · Portfolio project record</p>
-      <h1>Portfolio project record.</h1>
-      <p class="lede">
-        One place for each stage of my portfolio project. Each Canvas submission
-        links to its page here.
-      </p>
-      <div class="table-scroll">
-        <table>
-          <thead>
-            <tr>
-              <th scope="col">Stage</th>
-              <th scope="col">Link</th>
-              <th scope="col">Status</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row">Review 1: Research</th>
-              <td>Private in Canvas (role cards and reflection)</td>
-              <td>Submitted</td>
-            </tr>
-            <tr>
-              <th scope="row">Review 2: Plan</th>
-              <td><a href="plan.html">Plan</a></td>
-              <td>Done. Classmate feedback is pending.</td>
-            </tr>
-            <tr>
-              <th scope="row">Review 3: Build A/B</th>
-              <td>Coming next</td>
-              <td>Not started</td>
-            </tr>
-            <tr>
-              <th scope="row">Review 4: Improve</th>
-              <td>Coming next</td>
-              <td>Not started</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <h2>Other projects</h2>
-      <ul>
-        <li>
-          T-shirt project:
-          <a href="https://kharelrija.github.io/IS117-Research/"
-            >EVERTHREAD project record</a
+      <section class="hero" aria-labelledby="intro-title">
+        <div>
+          <p class="eyebrow">NJIT student · IS117</p>
+          <h1 id="intro-title">
+            I turn what people need into working web pages, then test them with
+            real users.
+          </h1>
+          <p class="lede">
+            I'm building toward a software engineering role, and long-term
+            toward forward deployed engineering: building software with and for
+            the people who use it.
+          </p>
+          <div class="hero-links">
+            <a class="button button-primary" href="#projects"
+              >See my projects</a
+            >
+            <a class="button" href="https://github.com/kharelrija">GitHub</a>
+            <a class="button" href="Rija_Kharel_Resume.pdf">Résumé (PDF)</a>
+          </div>
+        </div>
+        <dl class="facts">
+          <dt>Aiming for</dt>
+          <dd>Software engineer → forward deployed engineer</dd>
+          <dt>Building with</dt>
+          <dd>HTML, CSS, JavaScript, Python, Git and GitHub</dd>
+          <dt>Learning next</dt>
+          <dd>Java and building with LLMs</dd>
+        </dl>
+      </section>
+      <section id="projects" aria-labelledby="projects-title">
+        <div class="section-head">
+          <h2 id="projects-title" style="border: 0; margin-top: 1rem">
+            Projects
+          </h2>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button type="button" data-filter="All" aria-pressed="true">
+              All
+            </button>
+            <button type="button" data-filter="Individual" aria-pressed="false">
+              Individual
+            </button>
+            <button type="button" data-filter="Group" aria-pressed="false">
+              Group
+            </button>
+          </div>
+        </div>
+        <p
+          id="filter-status"
+          class="eyebrow"
+          role="status"
+          aria-live="polite"
+        ></p>
+        <div id="project-grid" class="cards"></div>
+        <noscript
+          ><p>
+            Project cards need JavaScript. See the
+            <a href="one-page.html">one-page version</a> or the
+            <a href="record.html">project record</a>.
+          </p></noscript
+        >
+      </section>
+      <section aria-labelledby="how-title">
+        <h2 id="how-title">How I work</h2>
+        <ol class="steps">
+          <li>
+            <strong>Research</strong><br />Look at real examples and decide who
+            it's for.
+          </li>
+          <li>
+            <strong>Plan</strong><br />Write user stories, each with a check I
+            can test.
+          </li>
+          <li>
+            <strong>Build A/B</strong><br />Build two versions so a real test
+            picks the better one.
+          </li>
+          <li>
+            <strong>Improve</strong><br />Watch someone use it, fix one thing,
+            and have them try again.
+          </li>
+        </ol>
+      </section>
+      <section aria-labelledby="contact-title">
+        <h2 id="contact-title">Find me</h2>
+        <div class="hero-links">
+          <a class="button" href="https://github.com/kharelrija"
+            >GitHub: kharelrija</a
           >
-        </li>
-        <li>Group business project: <em>link to add</em></li>
-      </ul>
+          <a class="button" href="https://www.linkedin.com/in/rija-k-783848369/"
+            >LinkedIn</a
+          >
+          <a class="button" href="Rija_Kharel_Resume.pdf">Résumé (PDF)</a>
+        </div>
+      </section>
     </main>
     <footer>
       <div class="wrap">
-        IS117 portfolio project ·
-        <a href="https://github.com/kharelrija/portfolio">Repository</a>
+        Rija Kharel · IS117 portfolio ·
+        <a href="https://github.com/kharelrija/portfolio">Code on GitHub</a> ·
+        No phone number or home address is published here.
       </div>
     </footer>
   </body>
